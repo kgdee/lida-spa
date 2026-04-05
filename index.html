@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lida Spa</title>
+    <link rel="icon" href="favicon.png" type="image/x-icon" />
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="container">
+    <header class="navbar">
+      <div class="head">
+        <a href="#home"><h1>Lida Spa</h1></a>
+      </div>
+      <a href="#home"><h1 class="brand">Lida Spa</h1></a>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="bi bi-list"></i>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home" style="background-image: url(https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775291351/Spa/banner2_clo3ow.jpg)">
+        <h1>Relax & Rejuvenate</h1>
+        <p>Experience the best spa treatments</p>
+        <a href="#services" class="button">Discover More</a>
+      </section>
+
+      <section id="services" class="services">
+        <div class="title">
+          <h2>Our Services</h2>
+          <p class="subtitle">Tailored treatments designed for your ultimate relaxation</p>
+        </div>
+        <div class="content cards">
+          <div class="card">
+            <img src="https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775285804/Spa/services5_toxigm.png" />
+            <div class="body">
+              <h3>Hair Beauty</h3>
+              <p>Enhance your look with professional hair styling, coloring, and treatments.</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="https://res.cloudinary.com/kgdee/image/upload/v1775259459/Spa/services3_ruxxkh.jpg" />
+            <div class="body">
+              <h3>Massage</h3>
+              <p>Unwind your body and mind with soothing massages tailored to release tension and restore balance.</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="https://res.cloudinary.com/kgdee/image/upload/v1775285453/Spa/services4_vunqna.png" />
+            <div class="body">
+              <h3>Manicure & Pedicure</h3>
+              <p>Pamper your hands and feet with our luxury nail care services.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about" style="background-image: url(https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775347636/Spa/background1_ibruwt.jpg);">
+        <img src="https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775293655/Spa/banner3_u8tgmp.png" alt="Spa Relaxation" />
+
+        <div class="content">
+          <h2 class="title">About Our Spa</h2>
+          <p>Welcome to <span class="highlight">Lida Spa</span>, your sanctuary for relaxation and renewal. We believe true wellness begins with balance — mind, body, and spirit.</p>
+          <p>Our expert therapists combine traditional techniques with modern therapies to create a personalized experience that soothes, heals, and revitalizes.</p>
+          <p>From calming massages to rejuvenating skincare treatments, every visit is designed to help you unwind and reconnect with yourself.</p>
+
+          <a href="#gallery" class="button">Discover More</a>
+        </div>
+      </section>
+
+      <section class="gallery" id="gallery">
+        <div class="title">
+          <h2>Gallery</h2>
+          <p class="subtitle">Step into serenity</p>
+        </div>
+        <div class="images">
+          <img src="https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775286594/Spa/gallery1_vsatzo.png" />
+          <img src="https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775286592/Spa/gallery2_b5wgfa.png" />
+          <img src="https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775286589/Spa/gallery4_pzt7ox.png" /><img src="https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775286591/Spa/gallery7_vz9v1i.png" />
+          <img src="https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775286593/Spa/gallery5_nwrw2v.png" />
+          <img src="https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775286591/Spa/gallery3_jhts6o.png" /><img src="https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775287966/Spa/gallery11_rnrobk.png" />
+          <img src="https://res.cloudinary.com/kgdee/image/upload/q_auto/f_auto/v1775287964/Spa/gallery12_t17p0h.png" />
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-info">
+          <h2 class="title">Contact Us</h2>
+          <p class="subtitle">Relax, rejuvenate, and reconnect with us. Book your appointment or ask any questions.</p>
+
+          <div class="info-item location">
+            <i class="bi bi-geo-alt-fill"></i>
+            <a href="https://maps.app.goo.gl/cHzjbxJViHRjwET78" target="_blank">Jl. Werkudara No.537, Legian, Kec. Kuta, Kabupaten Badung, Bali 80361, Indonesia</a>
+          </div>
+
+          <div class="info-item phone">
+            <i class="bi bi-telephone-fill"></i>
+            <a href="tel:+6285792143571">+62 857-9214-3571</a>
+          </div>
+
+          <div class="info-item email">
+            <i class="bi bi-envelope"></i>
+            <a href="mailto:yomansindi@gmail.com">yomansindi@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <form action="https://formspree.io/f/xaqllbgq" method="POST">
+            <!-- <input type="hidden" name="_next" value="thankyou.html" /> -->
+            <input type="text" placeholder="Your Name" name="name" required />
+            <input type="email" placeholder="Your Email" name="email" required />
+            <textarea placeholder="Your Message" rows="5" name="message" required></textarea>
+            <button type="submit" class="button">Send</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span class="year">2026</span> Lida Spa. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
